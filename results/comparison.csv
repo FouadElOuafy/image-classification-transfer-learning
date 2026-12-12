@@ -1,0 +1,3 @@
+Model,Training time (min),Epochs run,Test accuracy,Precision (macro),Recall (macro),F1-score (macro),Total params,Trainable params,File size (MB)
+VGG19,2.4675,15,0.7837,0.7838,0.7837,0.7826,20029514,5130,80.2620
+DenseNet121,2.3201,15,0.8411,0.8430,0.8411,0.8413,7047754,10250,29.7893

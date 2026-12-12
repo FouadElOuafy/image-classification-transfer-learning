@@ -1,0 +1,13 @@
+# Environnement virtuel
+venv/
+.venv/
+# Jupyter
+.ipynb_checkpoints/
+# Python
+__pycache__/
+*.pyc
+# Modèles entraînés (trop lourds pour GitHub : VGG19 ≈ 80 Mo)
+models/
+# Système
+.DS_Store
+Thumbs.db
